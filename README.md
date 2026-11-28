@@ -1,7 +1,7 @@
 # Elton Peixoto
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,100:2563eb&text=Elton%20Peixoto&fontColor=ffffff&fontSize=42&fontAlignY=40&desc=Platform%20Engineering%20%E2%80%A2%20Cloud%20Architecture%20%E2%80%A2%20Open%20Source&descAlignY=62&descSize=18" alt="Elton Peixoto banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:07111f,100:16a34a&text=Elton%20Peixoto&fontColor=ffffff&fontSize=42&fontAlignY=40&desc=ImmunoOps%20%E2%80%A2%20Platform%20Engineering%20%E2%80%A2%20Cloud%20Architecture&descAlignY=62&descSize=18" alt="Elton Peixoto banner" />
 </p>
 
 <p align="center">
@@ -38,6 +38,8 @@ I build platform capabilities that make delivery faster, safer, and easier for e
 
 I am Co-Founder and Cloud Platform Architect at [ImmunoOps](https://immunoops.io), a cloud-native platform that unifies SRE, FinOps, observability, AI engineering, and Kubernetes automation under the principle **Predict. Prevent. Prevail.**
 
+I designed and wrote the observability foundations behind this platform: an OpenTelemetry-first telemetry pipeline for metrics, logs, and traces; tenant-aware ingestion; correlation of service, workload, and infrastructure signals; and the SLO/error-budget views that connect an incident to its operational and financial impact. The goal is actionable observability — from alert to root cause, remediation, and cost — rather than disconnected dashboards.
+
 - 10+ years in infrastructure and cloud
 - 6+ years focused on platform engineering and internal developer platforms
 - Strong background in AWS, GCP, Kubernetes, Terraform, Go, observability, governance, and FinOps
@@ -49,6 +51,7 @@ I am Co-Founder and Cloud Platform Architect at [ImmunoOps](https://immunoops.io
 Platform Engineering   -> scaffolding, guardrails, golden paths, delivery standards
 Cloud Architecture     -> AWS/GCP design, migrations, reliability, cost-aware decisions
 Kubernetes             -> EKS, GKE, GitOps, workload identity, zero-downtime rollouts
+Observability           -> OpenTelemetry pipelines, Prometheus metrics, logs/traces, SLOs, alert correlation
 Governance + FinOps    -> policy-as-code, quotas, tagging, remediation, cloud visibility
 Developer Experience   -> reduce cognitive load without reducing engineering autonomy
 ```
@@ -144,7 +147,7 @@ Developer Experience   -> reduce cognitive load without reducing engineering aut
 <details>
   <summary><strong>Português</strong></summary>
 
-Sou engenheiro de plataforma sênior, cofundador e Cloud Platform Architect da [ImmunoOps](https://immunoops.io), com foco em cloud, Kubernetes, governança, automação, observabilidade, SRE e FinOps.
+Sou engenheiro de plataforma sênior, cofundador e Cloud Platform Architect da [ImmunoOps](https://immunoops.io). Desenhei e escrevi as fundações de observabilidade da plataforma, com pipelines baseados em OpenTelemetry para métricas, logs e traces, ingestão multitenant, correlação de sinais, SLOs e error budgets conectados ao impacto operacional e financeiro.
 
 - 10+ anos em infraestrutura e cloud
 - 6+ anos dedicados a platform engineering e internal developer platforms
