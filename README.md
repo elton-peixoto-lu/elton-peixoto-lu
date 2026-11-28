@@ -36,6 +36,8 @@
 
 I build platform capabilities that make delivery faster, safer, and easier for engineering teams.
 
+I am Co-Founder and Cloud Platform Architect at [ImmunoOps](https://immunoops.io), a cloud-native platform that unifies SRE, FinOps, observability, AI engineering, and Kubernetes automation under the principle **Predict. Prevent. Prevail.**
+
 - 10+ years in infrastructure and cloud
 - 6+ years focused on platform engineering and internal developer platforms
 - Strong background in AWS, GCP, Kubernetes, Terraform, Go, observability, governance, and FinOps
@@ -53,6 +55,8 @@ Developer Experience   -> reduce cognitive load without reducing engineering aut
 
 ## Currently
 
+- 🚀 Co-founding and leading the platform architecture of [ImmunoOps](https://immunoops.io)
+- 🎤 Speaker at [TDC Experience Porto Alegre](https://tdcxpoa.com.br/), sharing practical experiences in cloud-native platforms, SRE, observability, FinOps, and infrastructure engineering
 - 🔭 Building [WSAuthKit](https://github.com/elton-peixoto-lu/wsauthkit) — secure-by-default WebSocket JWT middleware in Go
 - 🌱 Deepening hands-on work with Workload Identity Federation and keyless CI/CD (GitHub Actions ↔ AWS/GCP)
 - ✍️ Writing about platform engineering, cloud governance, and FinOps
@@ -81,6 +85,7 @@ Developer Experience   -> reduce cognitive load without reducing engineering aut
 
 | Project | What I did | Link |
 |---|---|---|
+| `ImmunoOps` | Co-founded and architected a cloud-native SRE, FinOps, observability, AI, and Kubernetes operations platform | [immunoops.io](https://immunoops.io) |
 | `WSAuthKit` | Built and maintain a focused Go middleware for secure WebSocket JWT authentication | [github.com/elton-peixoto-lu/wsauthkit](https://github.com/elton-peixoto-lu/wsauthkit) |
 | `tsuru-client` | Fixed deploy behavior so app existence is checked before upload starts | [PR #264](https://github.com/tsuru/tsuru-client/pull/264) |
 | `tsuru ecosystem` | Active interest in platform/PaaS internals and contributor workflow around Tsuru | [tsuru/tsuru](https://github.com/tsuru/tsuru) |
@@ -134,18 +139,19 @@ Developer Experience   -> reduce cognitive load without reducing engineering aut
 - [String concatenation benchmark in Clojure](https://www.dio.me/articles/benchmark-de-concatenacao-de-strings-em-clojure-75b017975756)
 - [Linux abstraction layers: from `ls` to the kernel](https://www.linkedin.com/pulse/do-ls-ao-kernel-camadas-de-abstra%C3%A7%C3%A3o-linux-elton-peixoto-kbbjf/)
 - [Talk: Managing Cloud Limits to Sustain Growth](https://www.youtube.com/watch?v=zoJFGlcCSZQ)
+- [TDC Experience Porto Alegre](https://tdcxpoa.com.br/) — Speaker
 
 <details>
   <summary><strong>Português</strong></summary>
 
-Sou engenheiro de plataforma sênior com foco em cloud, Kubernetes, governança, automação e experiência do desenvolvedor.
+Sou engenheiro de plataforma sênior, cofundador e Cloud Platform Architect da [ImmunoOps](https://immunoops.io), com foco em cloud, Kubernetes, governança, automação, observabilidade, SRE e FinOps.
 
 - 10+ anos em infraestrutura e cloud
 - 6+ anos dedicados a platform engineering e internal developer platforms
 - Forte atuação em AWS, GCP, Kubernetes, Terraform, Go, observabilidade e FinOps
 - Encaro plataformas como produto: seguras por padrão, automatizadas por design e pensadas para reduzir carga cognitiva
 
-Também mantenho projetos próprios como o [WSAuthKit](https://github.com/elton-peixoto-lu/wsauthkit) e participo de open source com contribuições em projetos como [Tsuru](https://github.com/tsuru/tsuru) e [Fiber](https://github.com/gofiber/fiber/commit/225074ec2e9a633a842e68e0906af7f0d7692254).
+Também atuo como palestrante na [TDC Experience Porto Alegre](https://tdcxpoa.com.br/), mantenho projetos próprios como o [WSAuthKit](https://github.com/elton-peixoto-lu/wsauthkit) e participo de open source com contribuições em projetos como [Tsuru](https://github.com/tsuru/tsuru) e [Fiber](https://github.com/gofiber/fiber/commit/225074ec2e9a633a842e68e0906af7f0d7692254).
 
   </details>
 
