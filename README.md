@@ -159,5 +159,5 @@ Também atuo como palestrante na [TDC Experience Porto Alegre](https://tdcxpoa.c
   </details>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f172a,100:2563eb" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:07111f,100:16a34a" alt="Footer" />
 </p>
